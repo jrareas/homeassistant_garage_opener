@@ -1,0 +1,1 @@
+# homeassistant_garage_opener
