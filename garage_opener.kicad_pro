@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.0"
+      "sch_revision": "V1.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -665,7 +665,7 @@
         "uuid": "e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
       }
     ],
-    "used_designators": "#PWR1-20,#PWR102,#PWR107-108,C1-2,D1-3,FLASH1,I2C1,INT1,J1-5,K1,MOD1,P1,PROG1,Q1,R1-5,REED1,RELAY1,RST1,TFT1,U1",
+    "used_designators": "#PWR1-20,#PWR102,#PWR107-108,C1-2,D1-3,FLASH1,I2C1,INT1,J1-5,K1,MOD1,P1,PROG1,Q1,R1-5,REED1-2,RELAY1,RST1,SENSOR1,TFT1,U1",
     "variants": []
   },
   "sheets": [
