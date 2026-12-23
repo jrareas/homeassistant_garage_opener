@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Garage Door Opener")
-		(rev "V1.1")
+		(rev "V1.2")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -394,7 +394,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Plug_USB2.0"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -403,26 +403,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "P"
-				(at -10.16 19.05 0)
+			(property "Reference" "J"
+				(at 0 22.225 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "USB_C_Plug_USB2.0"
-				(at 12.7 19.05 0)
+			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -447,7 +445,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only Type-C Plug connector"
+			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -469,7 +467,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB*C*Plug*"
+			(property "ki_fp_filters" "USB*C*Receptacle*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -480,7 +478,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_14P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -537,6 +535,17 @@
 					)
 				)
 				(rectangle
+					(start 10.16 0.254)
+					(end 9.144 -0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
 					(start 10.16 -2.286)
 					(end 9.144 -2.794)
 					(stroke
@@ -547,8 +556,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -4.826)
+					(end 9.144 -5.334)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_14P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -749,7 +769,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_14P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -789,7 +809,7 @@
 				(pin bidirectional line
 					(at 15.24 10.16 180)
 					(length 5.08)
-					(name "CC"
+					(name "CC1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -919,7 +939,7 @@
 				(pin bidirectional line
 					(at 15.24 7.62 180)
 					(length 5.08)
-					(name "VCONN"
+					(name "CC2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -927,6 +947,42 @@
 						)
 					)
 					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4549,6 +4605,12 @@
 		(color 0 0 0 0)
 		(uuid "ef399c88-0589-4d8f-a08f-1f4b438979ce")
 	)
+	(junction
+		(at 58.42 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9a97e34-d319-4cd8-8de7-646d3750012a")
+	)
 	(no_connect
 		(at 77.47 92.71)
 		(uuid "8def5873-91c8-4f8d-96fe-f518410556e2")
@@ -4649,6 +4711,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 63.5) (xy 58.42 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d2e2d1a-2bc5-49ec-98af-67c4189a6f86")
+	)
+	(wire
+		(pts
 			(xy 83.82 134.62) (xy 64.77 134.62)
 		)
 		(stroke
@@ -4666,6 +4738,16 @@
 			(type default)
 		)
 		(uuid "3d82ee69-2948-4d66-8807-e5d5d1c63269")
+	)
+	(wire
+		(pts
+			(xy 58.42 69.85) (xy 58.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e454362-8825-4e77-ac51-9d2035703f05")
 	)
 	(wire
 		(pts
@@ -4726,6 +4808,16 @@
 			(type default)
 		)
 		(uuid "4a70c970-9dfc-42a0-8e0a-197c4ee2d877")
+	)
+	(wire
+		(pts
+			(xy 66.04 97.79) (xy 58.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bb3f957-5368-4b72-b784-af2a71e9e72d")
 	)
 	(wire
 		(pts
@@ -4806,6 +4898,16 @@
 			(type default)
 		)
 		(uuid "5f8ed0e0-3f1c-49fd-8d55-08e35b9e12a6")
+	)
+	(wire
+		(pts
+			(xy 66.04 73.66) (xy 66.04 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60f8f4c3-6cfe-4f03-a367-e35cd2d26305")
 	)
 	(wire
 		(pts
@@ -4899,6 +5001,26 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 63.5) (xy 58.42 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c7c26b-e740-474e-b65d-d80300b2a483")
+	)
+	(wire
+		(pts
+			(xy 58.42 97.79) (xy 35.56 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fe5d851-a2e8-42a3-b18c-0f351427fdc8")
+	)
+	(wire
+		(pts
 			(xy 226.06 113.03) (xy 223.52 113.03)
 		)
 		(stroke
@@ -4936,6 +5058,16 @@
 			(type default)
 		)
 		(uuid "9c9e9696-2585-413c-ab8c-52381887d7a2")
+	)
+	(wire
+		(pts
+			(xy 66.04 60.96) (xy 66.04 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d3d792f-a987-4f53-bde0-1ee2941df01d")
 	)
 	(wire
 		(pts
@@ -5126,6 +5258,16 @@
 			(type default)
 		)
 		(uuid "fd130ebf-8295-476f-9436-565f1bf81e53")
+	)
+	(wire
+		(pts
+			(xy 50.8 60.96) (xy 66.04 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdc172de-dc67-46d1-98aa-a944185d7b48")
 	)
 	(global_label "EN"
 		(shape input)
@@ -6482,6 +6624,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 66.04 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07c02db6-0fa9-4310-98eb-0979975e624a")
+		(property "Reference" "R6"
+			(at 67.5386 69.9516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 67.5386 72.263 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 66.04 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7464f22e-5f5a-403b-a64d-db85695c2c87")
+		)
+		(pin "2"
+			(uuid "b4a7b073-5173-4a03-9364-ebe270a74c74")
+		)
+		(instances
+			(project "garage_opener"
+				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 171.45 92.71 0)
 		(unit 1)
@@ -6711,119 +6933,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Plug_USB2.0")
-		(at 35.56 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31ab2ccf-f150-4a49-8c85-384633ddc4d1")
-		(property "Reference" "P1"
-			(at 35.56 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Plug_USB2.0"
-			(at 35.56 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
-			(at 39.37 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 39.37 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only Type-C Plug connector"
-			(at 35.56 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "SH"
-			(uuid "4ae48e97-f420-4464-af48-0131f457a5b0")
-		)
-		(pin "B12"
-			(uuid "87bb97c3-eb29-46c0-85d4-00ff9e19ce66")
-		)
-		(pin "B9"
-			(uuid "1cf27889-3c33-4ec6-8ea6-65e24f425b68")
-		)
-		(pin "B5"
-			(uuid "97048f38-8553-4ac4-bb2e-8892abff3445")
-		)
-		(pin "B4"
-			(uuid "aa0d5666-0c9f-43e1-8d32-83723d32f5de")
-		)
-		(pin "B1"
-			(uuid "95138f84-e9f9-4ea8-829d-d96c658ff8fa")
-		)
-		(pin "A12"
-			(uuid "8dc44699-1b61-4a65-b16a-9297b33a078b")
-		)
-		(pin "A1"
-			(uuid "2869e0df-581c-400b-9769-2d3fec2966c4")
-		)
-		(pin "A4"
-			(uuid "883cdd40-d364-4db0-a0e4-7240f41443c1")
-		)
-		(pin "A5"
-			(uuid "57c9548a-18e6-471d-9e00-090aa05e901d")
-		)
-		(pin "A6"
-			(uuid "b136016b-8096-4c47-ae2d-e294cbabe144")
-		)
-		(pin "A7"
-			(uuid "7b586e63-0a16-4dbd-bd6b-e7cc0bc782ef")
-		)
-		(pin "A9"
-			(uuid "24d94677-e63a-44ea-869e-96d5b35b62f3")
-		)
-		(instances
-			(project "garage_opener"
-				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
-					(reference "P1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 224.79 96.52 0)
 		(unit 1)
@@ -6972,6 +7081,86 @@
 			(project "garage_opener"
 				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 58.42 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4946dcc0-123c-4c07-aca7-5e6f4df6a0f3")
+		(property "Reference" "R5"
+			(at 59.9186 66.1416 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 59.9186 68.453 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "464e491c-e2a1-4b4e-8f19-44c93e268bb8")
+		)
+		(pin "2"
+			(uuid "afafd9c1-faad-4a32-85bf-f5f89980b4a0")
+		)
+		(instances
+			(project "garage_opener"
+				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8433,6 +8622,125 @@
 			(project "garage_opener"
 				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
+		(at 35.56 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f5a3662-e110-4d1c-95b0-b1f49d0dc887")
+		(property "Reference" "J1"
+			(at 35.56 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_14P"
+			(at 35.56 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
+			(at 39.37 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 39.37 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(at 35.56 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A9"
+			(uuid "700a2743-59a7-429e-a672-36799310c580")
+		)
+		(pin "A7"
+			(uuid "578937f1-5092-4e68-be1f-b4069dc576a5")
+		)
+		(pin "B12"
+			(uuid "120c2379-4a54-4871-b70e-277afa05bc30")
+		)
+		(pin "SH"
+			(uuid "ffcbeb2b-ad2e-44c7-a455-4e06ebd7d986")
+		)
+		(pin "B9"
+			(uuid "5b037821-0b48-4d44-b683-d0c56a2d3459")
+		)
+		(pin "B7"
+			(uuid "1d832c16-ad3f-495a-95ba-0eb774b5c93c")
+		)
+		(pin "A12"
+			(uuid "9cc04c8e-ba67-40b2-985c-ce87e316c06a")
+		)
+		(pin "B1"
+			(uuid "b6f16c1a-c356-4b7b-888a-054afb7202a6")
+		)
+		(pin "B4"
+			(uuid "70353fb6-9927-4e78-9e67-ebbee1692465")
+		)
+		(pin "B6"
+			(uuid "37f72f45-b63c-40c1-b086-02d333ddd21c")
+		)
+		(pin "B5"
+			(uuid "1daa8ea4-b3bb-4260-b547-e9688f7c361f")
+		)
+		(pin "A1"
+			(uuid "b64df80b-8d7e-4e86-a23c-4825102ef623")
+		)
+		(pin "A4"
+			(uuid "f4ac49be-7d1c-464d-8da6-817410788f06")
+		)
+		(pin "A5"
+			(uuid "6ef16ba0-bc16-404f-86de-2ea6d4b1d5c7")
+		)
+		(pin "A6"
+			(uuid "d1ce1d9a-a903-46a3-906b-1ee7b3f996ac")
+		)
+		(instances
+			(project "garage_opener"
+				(path "/e03044c2-be5d-4d9f-be36-e2bbc2e65b1a"
+					(reference "J1")
 					(unit 1)
 				)
 			)
